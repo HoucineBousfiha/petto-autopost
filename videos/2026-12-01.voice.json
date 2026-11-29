@@ -1,0 +1,75 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "Quick question. When's your dog's next booster due?"
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "If the answer is in a drawer, an old email, or a blurry photo, you're not alone."
+    },
+    {
+      "t": 6.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 8.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 10.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 13.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 13.5,
+      "text": "PETTO keeps vaccines, vet visits and health notes together."
+    },
+    {
+      "t": 17.5,
+      "text": "And it shows you what's coming up next."
+    },
+    {
+      "t": 17.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 21.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.4,
+      "text": "You get a heads-up before it's due. Easy."
+    },
+    {
+      "t": 23.6,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

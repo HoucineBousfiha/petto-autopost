@@ -1,0 +1,83 @@
+{
+  "voice": "am_michael",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "If your dog had a calendar, it would look like this."
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "Seven a.m. Stare at you until you wake up."
+    },
+    {
+      "t": 6.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 9.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 9.6,
+      "text": "Nine o'clock. A very important nap."
+    },
+    {
+      "t": 12.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 12.6,
+      "text": "Noon. Bark at the mail carrier."
+    },
+    {
+      "t": 15.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 15.6,
+      "text": "Three. Another nap, but louder."
+    },
+    {
+      "t": 18.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 18.6,
+      "text": "Six thirty. Dinner. Non-negotiable."
+    },
+    {
+      "t": 21.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.4,
+      "text": "Pepper never forgets dinner. With PETTO, neither will you."
+    },
+    {
+      "t": 23.6,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

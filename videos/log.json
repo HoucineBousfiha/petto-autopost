@@ -33,5 +33,12 @@
   {"date": "2026-11-26", "idea": "Fun: Thanksgiving - Mochi the cat's thankful list (the box not the gift, the warm laptop, 3 a.m. zoomies, you at dinner time)", "voice": "af_bella", "assets": ["add-pet-bg.png"]},
   {"date": "2026-11-27", "idea": "Feature: Ask PETTO AI - it remembers your pet (chicken allergy) and suggests a safe treat, still says ask your vet", "voice": "af_heart", "assets": ["onboarding-ai-history.png"]},
   {"date": "2026-11-28", "idea": "Tip: guests over this weekend - quiet room, no table scraps from guests, keep meals and walks on schedule (ask your vet)", "voice": "am_michael", "assets": ["screen-bg-shapes.png"]},
-  {"date": "2026-11-29", "idea": "Fun: POV your cat's Sunday to-do list (knock something off the table, nap in clean laundry, ignore the new toy, yell at 5 a.m.)", "voice": "af_bella", "assets": []}
+  {"date": "2026-11-29", "idea": "Fun: POV your cat's Sunday to-do list (knock something off the table, nap in clean laundry, ignore the new toy, yell at 5 a.m.)", "voice": "af_bella", "assets": []},
+  {"date": "2026-11-30", "idea": "Fun: honest dog review of your Monday - Biscuit rates the 6:30 alarm, you leaving, you coming home, late dinner", "voice": "am_michael", "assets": []},
+  {"date": "2026-12-01", "idea": "Feature: health records - vaccines, vet visits and health notes in one place, with a heads-up before the booster is due", "voice": "af_heart", "assets": ["healt-records-sreen.png"]},
+  {"date": "2026-12-02", "idea": "Tip: dark evenings - three indoor games (find the treats, towel roll, five-minute training), use part of dinner, ask your vet", "voice": "af_bella", "assets": ["assistant-chat-bg.png"]},
+  {"date": "2026-12-03", "idea": "Fun: if your dog had a calendar - Pepper's day (stare until you wake, nap, bark at the mail, louder nap, dinner non-negotiable)", "voice": "am_michael", "assets": []},
+  {"date": "2026-12-04", "idea": "Feature: home-screen widget - Charlotte's walks, meds and meals at a glance, overdue in red, tick tasks off", "voice": "af_heart", "assets": ["widget.png"]},
+  {"date": "2026-12-05", "idea": "Tip: decorating safely - tinsel and ribbon up high, wrapped chocolate off the floor, anchor the tree and tidy cords, call your vet", "voice": "af_bella", "assets": []},
+  {"date": "2026-12-06", "idea": "Fun: things your pet is judging you for - shoes on, eating without sharing, the vacuum, hitting snooze, then an on-time breakfast", "voice": "af_heart", "assets": ["petto-plus-main-bg-img.png"]}
 ]

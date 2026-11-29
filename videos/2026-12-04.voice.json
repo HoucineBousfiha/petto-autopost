@@ -1,0 +1,71 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "What if your pet's whole day was right on your home screen?"
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "Meet the PETTO widget. Walks, meds and meals, all in one glance."
+    },
+    {
+      "t": 6.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 11.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 11.6,
+      "text": "Anything overdue shows up in red, so nothing slips."
+    },
+    {
+      "t": 17.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 17.5,
+      "text": "Done with the walk? Tick it off."
+    },
+    {
+      "t": 18.8,
+      "sfx": "tap"
+    },
+    {
+      "t": 20.6,
+      "sfx": "tap"
+    },
+    {
+      "t": 21.0,
+      "text": "That's one less thing to keep in your head."
+    },
+    {
+      "t": 21.2,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

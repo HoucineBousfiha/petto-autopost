@@ -1,0 +1,75 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "Your pets are judging you. Quietly. Constantly. Here's the list."
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "Putting your shoes on? Leaving again. Unforgivable."
+    },
+    {
+      "t": 6.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 10.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 10.6,
+      "text": "Eating a sandwich without sharing? Rude."
+    },
+    {
+      "t": 14.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 14.6,
+      "text": "Turning on the vacuum? Total betrayal, apparently."
+    },
+    {
+      "t": 18.0,
+      "sfx": "pop"
+    },
+    {
+      "t": 18.1,
+      "text": "And hitting snooze? Breakfast was due at six."
+    },
+    {
+      "t": 21.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.4,
+      "text": "Well, at least breakfast can be on time. PETTO's got you."
+    },
+    {
+      "t": 23.6,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}
