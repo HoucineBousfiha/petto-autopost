@@ -1,0 +1,67 @@
+{
+  "voice": "af_bella",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "Is your dog getting a little older? Here are winter tips."
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "First, a warm bed, off the cold floor."
+    },
+    {
+      "t": 6.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 9.6,
+      "text": "Next, shorter walks, a little more often."
+    },
+    {
+      "t": 9.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 12.8,
+      "text": "And rugs on slippery floors, for steady paws."
+    },
+    {
+      "t": 12.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 16.2,
+      "text": "Stiff or slow to stand? Ask your vet."
+    },
+    {
+      "t": 20.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 20.4,
+      "text": "PETTO keeps their walks, meals and meds on one gentle schedule."
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

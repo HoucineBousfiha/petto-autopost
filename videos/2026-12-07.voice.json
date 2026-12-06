@@ -1,0 +1,75 @@
+{
+  "voice": "af_bella",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "POV: your cat just met the Christmas tree."
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "Day one. Suspicious sniffing, from a safe distance."
+    },
+    {
+      "t": 6.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 9.2,
+      "text": "Day two. She climbs it. Halfway."
+    },
+    {
+      "t": 9.2,
+      "sfx": "pop"
+    },
+    {
+      "t": 12.0,
+      "text": "Day three. One ornament. Then, slowly, all of them."
+    },
+    {
+      "t": 12.0,
+      "sfx": "pop"
+    },
+    {
+      "t": 15.6,
+      "text": "Day four? Naps underneath like nothing happened."
+    },
+    {
+      "t": 15.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 19.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 19.4,
+      "text": "The tree is optional. Dinner isn't. PETTO reminds you right on time."
+    },
+    {
+      "t": 21.6,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "voice": "am_michael",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "Biscuit wrote a letter to Santa. Let's read it."
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "Dear Santa. I have been mostly good."
+    },
+    {
+      "t": 9.4,
+      "text": "The shoe was already chewed when I found it."
+    },
+    {
+      "t": 13.0,
+      "text": "I would like one squirrel. Just one."
+    },
+    {
+      "t": 16.0,
+      "text": "Also, dinner on time. Every day. Forever."
+    },
+    {
+      "t": 20.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 20.4,
+      "text": "Good news, Biscuit. PETTO can grant that last one. Every single day."
+    },
+    {
+      "t": 21.0,
+      "sfx": "pop"
+    },
+    {
+      "t": 22.6,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

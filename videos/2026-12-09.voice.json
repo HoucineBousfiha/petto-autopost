@@ -1,0 +1,63 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "Not every pet is a golden retriever. And that's fine."
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "In PETTO, you just describe your pet in your own words. Meals, walks, quirks."
+    },
+    {
+      "t": 6.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 13.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 13.4,
+      "text": "And if something doesn't add up, PETTO notices. That's a parrot, not a dog."
+    },
+    {
+      "t": 16.6,
+      "sfx": "ding"
+    },
+    {
+      "t": 21.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.4,
+      "text": "Then it builds a care plan for every pet you've got. Easy."
+    },
+    {
+      "t": 21.9,
+      "sfx": "pop"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

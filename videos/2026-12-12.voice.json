@@ -1,0 +1,75 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "Here's your pet's whole day, all on one screen. Ready?"
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "Breakfast, the joint supplement, the morning walk. Tap each one when it's done."
+    },
+    {
+      "t": 8.6,
+      "sfx": "tap"
+    },
+    {
+      "t": 10.0,
+      "sfx": "tap"
+    },
+    {
+      "t": 11.4,
+      "sfx": "tap"
+    },
+    {
+      "t": 13.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 13.4,
+      "text": "It all lives on the home screen."
+    },
+    {
+      "t": 16.6,
+      "text": "Feeding, meds and walks, sorted by time, overdue on top."
+    },
+    {
+      "t": 16.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 21.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.4,
+      "text": "And when it's all ticked off? Lovely. Done for today."
+    },
+    {
+      "t": 22.4,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}
