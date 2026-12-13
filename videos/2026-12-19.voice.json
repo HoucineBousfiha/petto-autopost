@@ -1,0 +1,79 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "What if setting a reminder was as easy as asking?"
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "Just type it. Remind me about Charlotte's pill at nine, every day."
+    },
+    {
+      "t": 6.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 9.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 11.0,
+      "text": "PETTO sets it up in a tap."
+    },
+    {
+      "t": 11.4,
+      "sfx": "tap"
+    },
+    {
+      "t": 13.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 13.8,
+      "text": "It's added straight to Charlotte's care routine."
+    },
+    {
+      "t": 17.0,
+      "text": "Every night at nine, without a single sticky note."
+    },
+    {
+      "t": 17.2,
+      "sfx": "pop"
+    },
+    {
+      "t": 21.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.4,
+      "text": "Nine o'clock comes, you get a nudge, pill given. Done."
+    },
+    {
+      "t": 23.6,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "More than one pet at home? Then this one's for you."
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.0,
+      "text": "Charlotte needs her morning walk. Kiwi wants fresh fruit."
+    },
+    {
+      "t": 10.0,
+      "text": "Two pets, two routines."
+    },
+    {
+      "t": 10.2,
+      "sfx": "pop"
+    },
+    {
+      "t": 13.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 13.8,
+      "text": "In PETTO, you switch between them with one tap."
+    },
+    {
+      "t": 15.4,
+      "sfx": "tap"
+    },
+    {
+      "t": 17.6,
+      "text": "And there's room for a new pet, too."
+    },
+    {
+      "t": 17.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 21.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.4,
+      "text": "Everyone gets their own routine, and everyone gets fed on time."
+    },
+    {
+      "t": 22.4,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

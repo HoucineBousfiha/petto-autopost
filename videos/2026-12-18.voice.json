@@ -1,0 +1,79 @@
+{
+  "voice": "af_bella",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "Holiday food is tempting. Here's what stays off their plate."
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.4,
+      "text": "First, chocolate, especially dark chocolate."
+    },
+    {
+      "t": 6.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 9.4,
+      "text": "Grapes and raisins, even a few."
+    },
+    {
+      "t": 9.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 12.4,
+      "text": "Anything with onions or garlic, like stuffing."
+    },
+    {
+      "t": 12.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 15.4,
+      "text": "Sweets and gum with xylitol."
+    },
+    {
+      "t": 15.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 18.4,
+      "text": "And cooked bones from the roast."
+    },
+    {
+      "t": 18.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 21.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.4,
+      "text": "Think they ate something? Don't wait. Call your vet right away."
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

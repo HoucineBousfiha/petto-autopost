@@ -1,0 +1,67 @@
+{
+  "voice": "am_michael",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.3,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.6,
+      "text": "Winter walks can be tough on paws. Here are three quick habits."
+    },
+    {
+      "t": 1.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.4,
+      "text": "One. Wipe paws with a warm, damp cloth. Salt stings."
+    },
+    {
+      "t": 6.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 11.4,
+      "text": "Two. Check between their toes for ice and little cuts."
+    },
+    {
+      "t": 11.4,
+      "sfx": "pop"
+    },
+    {
+      "t": 15.8,
+      "text": "Three. Dry them fully, especially between the pads."
+    },
+    {
+      "t": 15.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 20.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.0,
+      "text": "Sore or cracked paws? Ask your vet. PETTO logs every walk."
+    },
+    {
+      "t": 22.4,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}
