@@ -1,0 +1,67 @@
+{
+  "voice": "af_bella",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.1,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.4,
+      "text": "New year, new habit. Let's brush your dog's teeth."
+    },
+    {
+      "t": 5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 5.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.9,
+      "text": "First, let them lick some dog toothpaste."
+    },
+    {
+      "t": 9.3,
+      "sfx": "pop"
+    },
+    {
+      "t": 9.4,
+      "text": "Next, gently rub their teeth with your finger."
+    },
+    {
+      "t": 12.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 12.9,
+      "text": "Then try a soft brush for a few seconds."
+    },
+    {
+      "t": 16.4,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 16.7,
+      "text": "Never use human toothpaste. It can be toxic."
+    },
+    {
+      "t": 21,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 21.3,
+      "text": "Set a reminder. And for sore gums, ask your vet."
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

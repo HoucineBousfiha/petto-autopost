@@ -1,0 +1,67 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.1,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.4,
+      "text": "New pet at home? Congratulations. Now what?"
+    },
+    {
+      "t": 5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 5.4,
+      "text": "When do they eat? How many walks? And what about flea treatment?"
+    },
+    {
+      "t": 5.7,
+      "sfx": "pop"
+    },
+    {
+      "t": 6.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 7.5,
+      "sfx": "pop"
+    },
+    {
+      "t": 11,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 11.4,
+      "text": "Tell PETTO about your pet, and it sets up a daily care routine. Meals, walks, treatments and more."
+    },
+    {
+      "t": 19.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 19.9,
+      "text": "Need a later walk? You can change it anytime. It's your routine."
+    },
+    {
+      "t": 22.6,
+      "sfx": "tap"
+    },
+    {
+      "t": 22.9,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

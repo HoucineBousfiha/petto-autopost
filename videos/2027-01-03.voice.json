@@ -1,0 +1,79 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.1,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.4,
+      "text": "You're back at work tomorrow. And your dog just found out."
+    },
+    {
+      "t": 5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 5.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 5.9,
+      "text": "First, Noodle noticed the alarm."
+    },
+    {
+      "t": 8.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 8.9,
+      "text": "Then, the work shoes came out."
+    },
+    {
+      "t": 11.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 11.9,
+      "text": "One shoe is now mysteriously missing."
+    },
+    {
+      "t": 14.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 14.9,
+      "text": "And who will drop the snacks?"
+    },
+    {
+      "t": 17.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 17.7,
+      "text": "But the walk? Not negotiable."
+    },
+    {
+      "t": 20.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 20.9,
+      "text": "Busy week ahead? PETTO reminds you when it's walk time."
+    },
+    {
+      "t": 23.6,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

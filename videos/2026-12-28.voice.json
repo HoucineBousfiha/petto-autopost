@@ -1,0 +1,71 @@
+{
+  "voice": "af_bella",
+  "speed": 1.0,
+  "music_volume": 0.3,
+  "cues": [
+    {
+      "t": 0.1,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 0.4,
+      "text": "It's time for your annual review. Your cat is running it."
+    },
+    {
+      "t": 5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6,
+      "sfx": "pop"
+    },
+    {
+      "t": 6.1,
+      "text": "Lap warmth? Excellent. You sat very still."
+    },
+    {
+      "t": 9.6,
+      "sfx": "pop"
+    },
+    {
+      "t": 9.7,
+      "text": "Opening doors? Honestly, far too slow."
+    },
+    {
+      "t": 13.2,
+      "sfx": "pop"
+    },
+    {
+      "t": 13.3,
+      "text": "Sharing your tuna? We need to talk."
+    },
+    {
+      "t": 16.8,
+      "sfx": "pop"
+    },
+    {
+      "t": 16.9,
+      "text": "And your breakfast speed is under review."
+    },
+    {
+      "t": 20.5,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 20.9,
+      "text": "Want a better score next year? PETTO reminds you when breakfast is due."
+    },
+    {
+      "t": 23.6,
+      "sfx": "ding"
+    },
+    {
+      "t": 26.0,
+      "sfx": "whoosh"
+    },
+    {
+      "t": 26.5,
+      "text": "PETTO. Free on iOS and Android."
+    }
+  ]
+}

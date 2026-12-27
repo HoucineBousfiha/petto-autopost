@@ -413,5 +413,53 @@
     "idea": "Fun: Pumpkin's house rules for the holidays - floor food is mine, the doorbell is an emergency, every guest pets me, dinner at six thirty holiday or not (PETTO covers that one)",
     "voice": "af_heart",
     "assets": []
+  },
+  {
+    "date": "2026-12-28",
+    "idea": "Fun: your annual performance review, by Miso the cat - lap warmth exceeds expectations, door opening too slow, sharing tuna needs work, breakfast speed under review; PETTO helps with breakfast on time",
+    "voice": "af_bella",
+    "assets": []
+  },
+  {
+    "date": "2026-12-29",
+    "idea": "Tip: New Year fireworks prep - walk before dark, windows and curtains closed, a cosy hiding spot, ID tag and chip details up to date; very scared pets = ask your vet now",
+    "voice": "am_michael",
+    "assets": []
+  },
+  {
+    "date": "2026-12-30",
+    "idea": "Feature: retire the sticky notes - feeding, medication and walk notes fall off the fridge, one PETTO reminder on the lock screen instead, tap to tick it off",
+    "voice": "af_heart",
+    "assets": [
+      "onboarding-reminders.png"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "idea": "Fun: Waffles the dog's New Year's resolutions, crossed out one by one - bark less (the postman came), stop stealing socks, share the sofa; the only one that stays is dinner on time",
+    "voice": "am_michael",
+    "assets": []
+  },
+  {
+    "date": "2027-01-01",
+    "idea": "Tip: New Year habit - start brushing your dog's teeth: let them lick pet toothpaste, gentle finger along the gums, then a soft brush for a few seconds; never human toothpaste, sore gums or bad breath = ask your vet",
+    "voice": "af_bella",
+    "assets": [
+      "screen-bg-shapes.png"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "idea": "Feature: new pet this year? add them once and PETTO lays out the whole care routine (meals, supplement, walk, flea treatment), edit any time - scrolling 'You're all set' screen",
+    "voice": "af_heart",
+    "assets": [
+      "you're-all-set-screen.png"
+    ]
+  },
+  {
+    "date": "2027-01-03",
+    "idea": "Fun: POV the holidays end tomorrow and Noodle the dog finds out - texts about the alarm clock, work shoes and the laptop bag, offers to be your new manager; PETTO keeps walk time the same",
+    "voice": "af_heart",
+    "assets": []
   }
 ]
